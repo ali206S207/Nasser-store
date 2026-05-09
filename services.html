@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nasser Store | الخدمات</title>
+    <meta name="description" content="خدمات Nasser Store بعد البيع والتجهيز ونقل البيانات." />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="skip-link" href="#services">تخطي للمحتوى</a>
+      <nav class="nav-shell" aria-label="التنقل الرئيسي">
+        <a class="brand" href="index.html" aria-label="Nasser Store"><span class="brand-mark">NS</span><span><strong>Nasser Store</strong><small>Mobile & Accessories</small></span></a>
+        <div class="nav-links">
+          <a href="index.html">الرئيسية</a><a href="products.html">المنتجات</a><a class="active" href="services.html">الخدمات</a><a href="checkout.html">الفاتورة</a>
+        </div>
+        <button class="cart-trigger" type="button" data-open-cart aria-label="فتح السلة"><i data-lucide="shopping-bag" aria-hidden="true"></i><span>السلة</span><b id="cartCount">0</b></button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero services-hero">
+        <div>
+          <span class="eyebrow">خدمات المحل</span>
+          <h1>مش بيع جهاز وخلاص</h1>
+          <p>Nasser Store يقدر يبيع تجربة كاملة: تجهيز الجهاز، نقل البيانات، حماية، وضمان واضح يطمن العميل.</p>
+        </div>
+      </section>
+
+      <section class="section-shell services" id="services">
+        <div class="section-heading"><span class="eyebrow">إضافات تقوي البيع</span><h2>خدمات تظهر قيمة المحل</h2></div>
+        <div class="service-grid">
+          <article><i data-lucide="repeat-2" aria-hidden="true"></i><h3>بدل جهازك</h3><p>تقييم مبدئي للموبايل القديم وخصمه من سعر الجهاز الجديد بعد المعاينة.</p></article>
+          <article><i data-lucide="database-backup" aria-hidden="true"></i><h3>نقل بيانات</h3><p>نقل الصور والواتساب وجهات الاتصال قبل تسليم الجهاز الجديد.</p></article>
+          <article><i data-lucide="sparkles" aria-hidden="true"></i><h3>تجهيز كامل</h3><p>تركيب اسكرينة وجراب وتفعيل الحسابات الأساسية للعميل.</p></article>
+          <article><i data-lucide="shield-check" aria-hidden="true"></i><h3>ضمان واستبدال</h3><p>سياسة واضحة للضمان والاستبدال حسب حالة المنتج ونوع الضمان.</p></article>
+          <article><i data-lucide="battery-charging" aria-hidden="true"></i><h3>اختبار قبل التسليم</h3><p>فحص البطارية والكاميرا والشحن والسماعة قبل خروج الجهاز من الفرع.</p></article>
+          <article><i data-lucide="message-circle" aria-hidden="true"></i><h3>طلب واتساب</h3><p>العميل يرسل فاتورة منظمة على رقم المحل بدل رسائل متفرقة.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-panel" id="cartPanel" aria-label="سلة الشراء" aria-hidden="true">
+      <div class="cart-backdrop" data-close-cart></div>
+      <section class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <div class="cart-header"><div><span class="eyebrow">فاتورة مبدئية</span><h2 id="cartTitle">سلة Nasser Store</h2></div><button class="icon-btn" type="button" data-close-cart aria-label="إغلاق السلة"><i data-lucide="x" aria-hidden="true"></i></button></div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="invoice-box"><div><span>عدد المنتجات</span><strong id="invoiceItems">0</strong></div><div><span>الإجمالي</span><strong id="invoiceTotal">0 EGP</strong></div><small>الأسعار استرشادية وقد تتغير حسب التوفر والضمان واللون.</small></div>
+        <a class="btn primary full" href="checkout.html" data-close-cart><i data-lucide="clipboard-check" aria-hidden="true"></i>إكمال الفاتورة</a>
+      </section>
+    </aside>
+
+    <footer class="site-footer"><strong>Nasser Store</strong><span>طلبات واتساب: +201012165398</span><a href="https://wa.me/201012165398" target="_blank" rel="noreferrer">تواصل مباشر</a></footer>
+  </body>
+</html>

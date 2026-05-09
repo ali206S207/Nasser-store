@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nasser Store | الرئيسية</title>
+    <meta name="description" content="Nasser Store متجر موبايلات واكسسوارات بكتالوج وفاتورة واتساب." />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="skip-link" href="#main">تخطي للمحتوى</a>
+      <nav class="nav-shell" aria-label="التنقل الرئيسي">
+        <a class="brand" href="index.html" aria-label="Nasser Store">
+          <span class="brand-mark">NS</span>
+          <span><strong>Nasser Store</strong><small>Mobile & Accessories</small></span>
+        </a>
+        <div class="nav-links">
+          <a class="active" href="index.html">الرئيسية</a>
+          <a href="products.html">المنتجات</a>
+          <a href="services.html">الخدمات</a>
+          <a href="checkout.html">الفاتورة</a>
+        </div>
+        <button class="cart-trigger" type="button" data-open-cart aria-label="فتح السلة">
+          <i data-lucide="shopping-bag" aria-hidden="true"></i><span>السلة</span><b id="cartCount">0</b>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-media" role="img" aria-label="موبايلات حديثة داخل متجر Nasser Store"></div>
+        <div class="hero-content">
+          <p class="eyebrow">أجهزة أصلية | ضمان | طلب واتساب</p>
+          <h1>Nasser Store</h1>
+          <p>موقع متجر احترافي للموبايلات والاكسسوارات، يقسم المنتجات بوضوح ويحوّل الطلب لفاتورة واتساب جاهزة للمحل.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="products.html"><i data-lucide="smartphone" aria-hidden="true"></i>تسوق المنتجات</a>
+            <a class="btn secondary" href="checkout.html"><i data-lucide="receipt-text" aria-hidden="true"></i>جهز الفاتورة</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="مميزات المتجر">
+        <article><i data-lucide="shield-check" aria-hidden="true"></i><span>ضمان محلي</span><strong>استبدال خلال 14 يوم</strong></article>
+        <article><i data-lucide="truck" aria-hidden="true"></i><span>توصيل سريع</span><strong>القاهرة والجيزة</strong></article>
+        <article><i data-lucide="badge-percent" aria-hidden="true"></i><span>عروض يومية</span><strong>خصومات على الباندلز</strong></article>
+        <article><i data-lucide="wrench" aria-hidden="true"></i><span>خدمة فنية</span><strong>نقل بيانات وتركيب حماية</strong></article>
+      </section>
+
+      <section class="section-shell page-intro">
+        <div>
+          <span class="eyebrow">ليه Multi Page؟</span>
+          <h2>الموقع بقى أقرب لمتجر حقيقي مش مجرد بروشور</h2>
+          <p>الرئيسية تعرض قيمة المحل، صفحة المنتجات للبيع والبحث، صفحة الخدمات تبني ثقة، وصفحة الفاتورة تختم الطلب على واتساب.</p>
+        </div>
+        <a class="btn primary" href="products.html"><i data-lucide="arrow-left" aria-hidden="true"></i>افتح الكتالوج</a>
+      </section>
+
+      <section class="section-shell">
+        <div class="section-heading">
+          <span class="eyebrow">مختارات المحل</span>
+          <h2>عروض جاهزة للبيع السريع</h2>
+        </div>
+        <div class="deal-grid">
+          <article class="deal-card dark">
+            <span>باقة Premium</span>
+            <h3>iPhone + AirPods + اسكرينة</h3>
+            <p>باقة مناسبة للعميل اللي عاوز جهاز كامل جاهز للاستخدام من أول يوم.</p>
+            <button class="btn light" type="button" data-bundle="premium">أضف الباقة</button>
+          </article>
+          <article class="deal-card warm">
+            <span>أفضل قيمة</span>
+            <h3>Android Bundle</h3>
+            <p>موبايل متوسط + شاحن سريع + باور بانك بسعر مناسب.</p>
+            <button class="btn dark-btn" type="button" data-bundle="value">أضف الباقة</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-panel" id="cartPanel" aria-label="سلة الشراء" aria-hidden="true">
+      <div class="cart-backdrop" data-close-cart></div>
+      <section class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <div class="cart-header">
+          <div><span class="eyebrow">فاتورة مبدئية</span><h2 id="cartTitle">سلة Nasser Store</h2></div>
+          <button class="icon-btn" type="button" data-close-cart aria-label="إغلاق السلة"><i data-lucide="x" aria-hidden="true"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="invoice-box">
+          <div><span>عدد المنتجات</span><strong id="invoiceItems">0</strong></div>
+          <div><span>الإجمالي</span><strong id="invoiceTotal">0 EGP</strong></div>
+          <small>الأسعار استرشادية وقد تتغير حسب التوفر والضمان واللون.</small>
+        </div>
+        <a class="btn primary full" href="checkout.html" data-close-cart><i data-lucide="clipboard-check" aria-hidden="true"></i>إكمال الفاتورة</a>
+      </section>
+    </aside>
+
+    <footer class="site-footer">
+      <strong>Nasser Store</strong><span>طلبات واتساب: +201012165398</span>
+      <a href="https://wa.me/201012165398" target="_blank" rel="noreferrer">تواصل مباشر</a>
+    </footer>
+  </body>
+</html>
